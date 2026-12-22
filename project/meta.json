@@ -12,8 +12,8 @@
         "supabase",
         "vercel"
       ],
-      "titleEn": "Perform testing and fixes on the website",
-      "descEn": "Perform testing and fixes on the PKL student attendance website"
+      "descEn": "Melakukan testing dan perbaikan  pada website absensi siswa pkl,",
+      "titleEn": "Melakukan Testing dan perbaikan pada website"
     },
     "WhatsApp Image 2026-07-09 at 12.06.57.jpeg": {
       "title": "Mengembangkan website absensi siswa pkl",
@@ -36,8 +36,8 @@
         "it-monitor",
         "it-maintenance"
       ],
-      "titleEn": "Melakukan perbaikan pada pc ",
-      "descEn": "Perform repairs on PC where keyboard and mouse are not working"
+      "titleEn": "Melakukan perbaikan pada pc",
+      "descEn": "Melakukan perbaikan pada pc yang dimana keyboard dan mouse nya tidak bekerja"
     },
     "WhatsApp Image 2026-07-22 at 09.57.08.jpeg": {
       "title": "Melakukan testing pada keyboard dan mouse pc",
@@ -45,8 +45,8 @@
       "techStack": [
         "it-pc"
       ],
-      "titleEn": "Perform testing on PC keyboard and mouse",
-      "descEn": ""
+      "descEn": "",
+      "titleEn": "Melakukan testing pada keyboard dan mouse pc"
     },
     "WhatsApp Image 2026-07-22 at 09.57.26.jpeg": {
       "title": "Memperbaiki masalah pada database web",
@@ -84,13 +84,23 @@
     "css",
     "git",
     "python",
-    "nginx",
     "supabase",
     "vercel",
-    "gnubash",
     "vuedotjs",
     "debian",
-    "tailwindcss"
+    "tailwindcss",
+    "android",
+    "linux",
+    "mikrotik",
+    "nvidia",
+    "ubuntu",
+    "virtualbox",
+    "kotlin",
+    "mongodb",
+    "vite",
+    "github",
+    "gitlab",
+    "react"
   ],
   "profile": {
     "name": "M. Hilmi Firjatullah Adi",
@@ -115,6 +125,7 @@
     "linkedin": "https://linkedin.com/in/mhilmifa",
     "website": "https://mhilmi.my.id",
     "cvFileName": "",
+    "lanyardPhoto": "",
     "primaryRoleEn": "IT Support & Developer",
     "rolesEn": [
       "IT Support Specialist",
