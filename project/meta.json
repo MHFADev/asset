@@ -12,8 +12,8 @@
         "supabase",
         "vercel"
       ],
-      "titleEn": "Carrying out testing and improvements to the website",
-      "descEn": "Carrying out testing and improvements to the street student attendance website,"
+      "titleEn": "Perform testing and fixes on the website",
+      "descEn": "Perform testing and fixes on the student internship attendance website"
     },
     "WhatsApp Image 2026-07-09 at 12.06.57.jpeg": {
       "title": "Mengembangkan website absensi siswa pkl",
@@ -36,8 +36,8 @@
         "it-monitor",
         "it-maintenance"
       ],
-      "titleEn": "Melakukan perbaikan pada pc",
-      "descEn": "Repairing a PC where the keyboard and mouse don't work"
+      "titleEn": "Melakukan perbaikan pada pc ",
+      "descEn": "Perform repairs on a PC where the keyboard and mouse are not working"
     },
     "WhatsApp Image 2026-07-22 at 09.57.08.jpeg": {
       "title": "Melakukan testing pada keyboard dan mouse pc",
@@ -45,8 +45,8 @@
       "techStack": [
         "it-pc"
       ],
-      "descEn": "",
-      "titleEn": "Testing the PC keyboard and mouse"
+      "titleEn": "Perform testing on the PC keyboard and mouse",
+      "descEn": ""
     },
     "WhatsApp Image 2026-07-22 at 09.57.26.jpeg": {
       "title": "Memperbaiki masalah pada database web",
@@ -95,7 +95,7 @@
   "profile": {
     "name": "M. Hilmi Firjatullah Adi",
     "shortName": "M. Hilmi F.A.",
-    "primaryRole": "IT Support & Devloper ",
+    "primaryRole": "IT Support & Developer",
     "roles": [
       "IT Support Specialist",
       "Full-Stack Developer",
@@ -115,7 +115,7 @@
     "linkedin": "https://linkedin.com/in/mhilmifa",
     "website": "https://mhilmi.my.id",
     "cvFileName": "",
-    "primaryRoleEn": "IT Support & Devloper",
+    "primaryRoleEn": "IT Support & Developer",
     "rolesEn": [
       "IT Support Specialist",
       "Full-Stack Developer",
@@ -128,5 +128,34 @@
     "aboutSecondaryEn": "Working across infrastructure and software, I turn messy, complex environments into stable, well-documented ones. From network admin to shipping Next.js applications — the goal is always the same: seamless, dependable results.",
     "availabilityEn": "Open for freelance, contract, and full-time roles. If you have a system to stabilize or a product to ship, I’d love to hear about it.",
     "extraLinks": []
-  }
+  },
+  "githubProjects": {
+    "world": {
+      "edits": {
+        "meja-kerja": {
+          "titleId": "Melakakukan Pengecekan Keyboard",
+          "titleEn": "Performing a Keyboard Check",
+          "bodyId": "Mengecek kondisi keyboard di situs online",
+          "bodyEn": "Checking the condition of a keyboard on an online site",
+          "eyebrowId": "01 • Cek",
+          "eyebrowEn": "01 • Check",
+          "shortId": "Keyboard",
+          "shortEn": "Keyboard",
+          "tagsId": [
+            "Perawatan"
+          ],
+          "tagsEn": [
+            "Maintenance"
+          ]
+        }
+      }
+    }
+  },
+  "projectOrder": [
+    "IMG_20260709_130641.jpg",
+    "WhatsApp Image 2026-07-09 at 12.06.57.jpeg",
+    "WhatsApp Image 2026-07-11 at 12.08.26.jpeg",
+    "WhatsApp Image 2026-07-22 at 09.57.08.jpeg",
+    "WhatsApp Image 2026-07-22 at 09.57.26.jpeg"
+  ]
 }
