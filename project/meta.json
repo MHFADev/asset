@@ -13,7 +13,7 @@
         "vercel"
       ],
       "titleEn": "Perform testing and fixes on the website",
-      "descEn": "Perform testing and fixes on the student internship attendance website"
+      "descEn": "Perform testing and fixes on the PKL student attendance website"
     },
     "WhatsApp Image 2026-07-09 at 12.06.57.jpeg": {
       "title": "Mengembangkan website absensi siswa pkl",
@@ -37,7 +37,7 @@
         "it-maintenance"
       ],
       "titleEn": "Melakukan perbaikan pada pc ",
-      "descEn": "Perform repairs on a PC where the keyboard and mouse are not working"
+      "descEn": "Perform repairs on PC where keyboard and mouse are not working"
     },
     "WhatsApp Image 2026-07-22 at 09.57.08.jpeg": {
       "title": "Melakukan testing pada keyboard dan mouse pc",
@@ -45,7 +45,7 @@
       "techStack": [
         "it-pc"
       ],
-      "titleEn": "Perform testing on the PC keyboard and mouse",
+      "titleEn": "Perform testing on PC keyboard and mouse",
       "descEn": ""
     },
     "WhatsApp Image 2026-07-22 at 09.57.26.jpeg": {
@@ -146,6 +146,24 @@
           ],
           "tagsEn": [
             "Maintenance"
+          ]
+        },
+        "lapangan": {
+          "titleId": "Pembuatan Website",
+          "titleEn": "Website Creation",
+          "bodyId": "Membuat Website absensi untuk anak pkl yang pkl di politeknik ssr",
+          "bodyEn": "Creating an attendance website for interns (PKL students) at Politeknik SSR",
+          "eyebrowId": "03 • Website Absen",
+          "eyebrowEn": "03 • Absent Website",
+          "shortId": "Di Lab komputer",
+          "shortEn": "In the computer lab",
+          "tagsId": [
+            "Website",
+            "Programing"
+          ],
+          "tagsEn": [
+            "Website",
+            "Programing"
           ]
         }
       }
